@@ -1,4 +1,4 @@
-# [pepTrans](https://)
+# [pepTrans](https://10.1093/bib/bbag671)
 pepTrans: Embedding-Based Transformer Framework for Multi-Level Peptide–Protein Interaction Prediction
 # Overview
 
