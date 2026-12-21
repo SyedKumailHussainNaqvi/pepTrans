@@ -1,4 +1,4 @@
-# [pepTrans](https://10.1093/bib/bbag671)
+# [pepTrans](https://doi.org/10.1093/bib/bbag671)
 pepTrans: Embedding-Based Transformer Framework for Multi-Level Peptide–Protein Interaction Prediction
 # Overview
 
@@ -360,6 +360,24 @@ Important parameters include:
 - Generated embeddings are automatically saved in CSV or HDF5 format.
 - Example datasets are provided solely for reproducibility and usability demonstration.
 - Example datasets should not be used for benchmarking or scientific evaluation.
+
+---
+# Citation
+
+If you use **pepTrans** in your research, please cite [our paper in *Briefings in Bioinformatics*](https://doi.org/10.1093/bib/bbag671).
+
+```bibtex
+@article{naqvi2026peptrans,
+  title={pepTrans: embedding-based transformer framework for multi-level peptide--protein interaction prediction},
+  author={Naqvi, Syed Kumail Hussain and Cho, Hwangeui and Chong, Kil To and Tayara, Hilal},
+  journal={Briefings in Bioinformatics},
+  volume={27},
+  number={6},
+  pages={bbag671},
+  year={2026},
+  publisher={Oxford University Press}
+}
+```
 
 ---
 # License
